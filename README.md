@@ -10,6 +10,14 @@ Requires **Zygor Guides Viewer Forever** and **ForeverForge**. With ForeverForge
 
 For **WoW: Forever**. No guides or upstream artwork are included.
 
+## Put it on your bar
+
+A broker is a small icon or live readout from an addon. Choose **Zygor Forge Skin** to toggle the skin or right-click for Zygor options.
+
+- **Ellesmere UI** — In Data Bars, add a **Broker Plugin** block and choose the source.
+- **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.
+- **Standalone bars** — Try the new [Broker Warden](https://github.com/bhuddleston42/BrokerWarden), Titan Panel or Bazooka. One display is enough.
+
 ## Support
 
 Report reproducible problems through this repository's Issues tab. Include the addon version, client version and relevant error text.
