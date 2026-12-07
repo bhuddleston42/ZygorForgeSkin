@@ -2,6 +2,8 @@
 
 Zygor Forge Skin gives the Zygor guide viewer the same visual treatment as the surrounding ForeverForge UI: native shaded borders, a dark reading surface, restrained separators and a matching gold title.
 
+![Zygor guide with ForeverForge styling](https://media.forgecdn.net/attachments/2336/169/zygor-forge-detail-jpg.jpg)
+
 The skin follows the selected ForeverForge look while preserving Zygor's guide content, icons, navigation controls, text size, quest-state colors and saved placement. It styles the viewer at runtime and does not modify upstream addon files or redistribute their artwork.
 
 Use **/zs on** or **/zs off** to toggle the skin. **/zgforge** remains available, and the short aliases register only when unclaimed. The **Zygor Forge Skin** broker toggles styling with a left-click and opens Zygor options with a right-click.
@@ -10,7 +12,7 @@ Requires **Zygor Guides Viewer Forever** and **ForeverForge**. With ForeverForge
 
 For **WoW: Forever**. No guides or upstream artwork are included.
 
-## Put it on your bar
+## What's a broker?
 
 A broker is a small icon or live readout from an addon. Choose **Zygor Forge Skin** to toggle the skin or right-click for Zygor options.
 
