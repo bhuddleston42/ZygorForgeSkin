@@ -1,5 +1,5 @@
 local _,ns=...
-ns.VERSION="1.0.1"
+ns.VERSION="1.0.2"
 local queued,applying,overlay,base,main=false,false
 local hooked=setmetatable({}, {__mode="k"})
 local function media() return ForeverForge and ForeverForge.Media end
@@ -170,7 +170,7 @@ SLASH_ZYGORFORGESKIN1="/zgforge"
 SlashCmdList.ZYGORFORGESKIN=command
 local broker=LibStub and LibStub("LibDataBroker-1.1",true)
 if broker then broker:NewDataObject("Zygor Forge Skin",{
-    type="launcher",label="Zygor skin",icon="Interface\\Icons\\INV_Misc_Book_09",
+    type="launcher",label="Zygor Forge Skin",icon="Interface\\Icons\\INV_Misc_Book_09",
     OnClick=function(_,button)
         if button=="RightButton" and ZygorGuidesViewer and ZygorGuidesViewer.OpenOptions then ZygorGuidesViewer:OpenOptions()
         else command("") end

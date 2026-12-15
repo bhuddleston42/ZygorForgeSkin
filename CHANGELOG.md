@@ -1,3 +1,7 @@
+## 1.0.2
+
+- The broker label and tooltip now both say Zygor Forge Skin.
+
 # Changelog
 
 ## 1.0.1 — 2026-12-04
