@@ -12,6 +12,12 @@ Requires **Zygor Guides Viewer Forever** and **ForeverForge**. With ForeverForge
 
 For **WoW: Forever**. No guides or upstream artwork are included.
 
+## Named settings profiles
+
+Open **Profiles** to save the skin switch. Each character starts with a separate profile. Choose a profile under **Current profile** to share future edits. **Copy from** replaces the active settings once. Use **Save as** first if you want a separate copy. Switching profiles takes effect in game.
+
+Only the skin switch transfers. Guide selection and progress stay in Zygor.
+
 ## What's a broker?
 
 A broker is a small icon or live readout from an addon. Choose **Zygor Forge Skin** to toggle the skin or right-click for Zygor options.

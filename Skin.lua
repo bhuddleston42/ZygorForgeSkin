@@ -1,5 +1,5 @@
 local _,ns=...
-ns.VERSION="1.0.2"
+ns.VERSION="1.1.0"
 local queued,applying,overlay,base,main=false,false
 local hooked=setmetatable({}, {__mode="k"})
 local function media() return ForeverForge and ForeverForge.Media end

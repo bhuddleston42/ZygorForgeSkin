@@ -1,3 +1,7 @@
+## 1.1.0
+
+- Save named profiles for the skin switch. Share future changes or copy settings once.
+
 ## 1.0.2
 
 - The broker label and tooltip now both say Zygor Forge Skin.
