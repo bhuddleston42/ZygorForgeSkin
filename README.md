@@ -26,6 +26,10 @@ A broker is a small icon or live readout from an addon. Choose **Zygor Forge Ski
 - **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.
 - **Standalone bars** — Try [Broker Steward](https://github.com/bhuddleston42/BrokerWarden), Titan Panel or Bazooka. One display is enough.
 
+## UI support
+
+The guide viewer automatically matches your **ForeverForge** borders, background and title styling. If you use **ForeverForge UI**, the skin follows the look selected there. Zygor keeps your text size and quest colors.
+
 ## Support
 
 Report reproducible problems through this repository's Issues tab. Include the addon version, client version and relevant error text.
