@@ -1,5 +1,5 @@
 local _,ns=...
-ns.VERSION="1.1.0"
+ns.VERSION="1.1.1"
 local queued,applying,overlay,base,main=false,false
 local hooked=setmetatable({}, {__mode="k"})
 local function media() return ForeverForge and ForeverForge.Media end
@@ -172,13 +172,21 @@ local broker=LibStub and LibStub("LibDataBroker-1.1",true)
 if broker then broker:NewDataObject("Zygor Forge Skin",{
     type="launcher",label="Zygor Forge Skin",icon="Interface\\Icons\\INV_Misc_Book_09",
     OnClick=function(_,button)
-        if button=="RightButton" and ZygorGuidesViewer and ZygorGuidesViewer.OpenOptions then ZygorGuidesViewer:OpenOptions()
+        if button=="RightButton" then
+            if ZygorGuidesViewer and ZygorGuidesViewer.OpenOptions then ZygorGuidesViewer:OpenOptions() end
         else command("") end
     end,
     OnTooltipShow=function(t)
-        t:AddLine("Zygor Forge Skin")
+        if not t.NumLines or t:NumLines()==0 then t:AddLine("Zygor Forge Skin") end
+        local disabled=ZygorForgeSkinDB and ZygorForgeSkinDB.disabled
+        if disabled then t:AddLine("Styling off",.8,.85,.9)
+        elseif not media() then t:AddLine("Waiting for ForeverForge",1,.75,.3)
+        elseif not enabled() then t:AddLine("Waiting for Zygor",1,.75,.3)
+        elseif ns.active and ZygorGuidesViewer.CurrentSkinStyle==overlay then t:AddLine("Styling on",.55,1,.55)
+        elseif InCombatLockdown and InCombatLockdown() then t:AddLine("Styling updates after combat",1,.75,.3)
+        else t:AddLine("Applying styling…",.8,.85,.9) end
         t:AddLine("Left-click: toggle ForeverForge styling",1,1,1)
-        t:AddLine("Right-click: Zygor options",1,1,1)
+        if ZygorGuidesViewer and ZygorGuidesViewer.OpenOptions then t:AddLine("Right-click: Zygor options",1,1,1) end
     end,
 })end
 local events=CreateFrame("Frame")

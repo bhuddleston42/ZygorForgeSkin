@@ -1,3 +1,7 @@
+## 1.1.1
+
+- Show whether styling is on, off or waiting for Forge or Zygor. Only offer Zygor options when they are available.
+
 ## 1.1.0
 
 - Save named profiles for the skin switch. Share future changes or copy settings once.

@@ -20,7 +20,7 @@ Only the skin switch transfers. Guide selection and progress stay in Zygor.
 
 ## What's a broker?
 
-A broker is a small icon or live readout from an addon. Choose **Zygor Forge Skin** to toggle the skin or right-click for Zygor options.
+A broker is a small icon or live readout from an addon. Hover over **Zygor Forge Skin** to see whether styling is active, off or waiting for an addon. Click to toggle it or right-click for Zygor options when available.
 
 - **Ellesmere UI** — In Data Bars, add a **Broker Plugin** block and choose the source.
 - **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.
