@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Zygor Forge Skin
 ## Notes: Styles Zygor with the active ForeverForge palette and native border art.
-## Version: 1.1.1
+## Version: 1.1.2
 ## Author: Baraius
 ## Dependencies: ZygorGuidesViewerForever
 ## OptionalDeps: ForeverForge, ForeverForge_UI, SimpleAddonManager
@@ -13,5 +13,6 @@ Libs\LibDataBroker-1.1.lua
 Skin.lua
 Presets.lua
 Libs\StewardProfiles.lua
+WhatsNew.lua
 Libs\StewardSettings.lua
 Profiles.lua

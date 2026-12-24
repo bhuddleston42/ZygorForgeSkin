@@ -1,3 +1,9 @@
+## 1.1.2
+
+### New
+
+- Open **What's New** in settings to read recent changes in game.
+
 ## 1.1.1
 
 - Show whether styling is on, off or waiting for Forge or Zygor. Only offer Zygor options when they are available.
