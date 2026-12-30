@@ -33,3 +33,7 @@ The guide viewer automatically matches your **ForeverForge** borders, background
 ## Support
 
 Report reproducible problems through this repository's Issues tab. Include the addon version, client version and relevant error text.
+
+## Report an issue
+
+[Report an issue on GitHub](https://github.com/bhuddleston42/ZygorForgeSkin/issues). Include your addon version, what you did, and what happened. Remove personal details from screenshots and error messages.
